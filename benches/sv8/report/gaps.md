@@ -6,9 +6,6 @@ Human fill only — do not invent numbers to clear these.
 ## Open gaps
 
 - **simd_vlres_g32**: mid_in_el_cyc empty
-- **softlib_simt_c3e2e_dual_drain_g32**: missing report/plots/softlib_simt_c3e2e_dual_drain_g32_running_ipc.png
-- **simd_vlres_g32**: missing report/plots/simd_vlres_g32_running_ipc.png
-- **simt_asc_live_g32**: missing report/plots/simt_asc_live_g32_running_ipc.png
 
 ## Quarantined trail (must not enter ANALYSIS conclusion)
 
